@@ -9,7 +9,7 @@ export class HomePage {
   constructor(page: Page) {
     this.page = page;
     this.searchBox = page.locator('[data-test="search-query"]');
-    this.productNames = page.locator('[data-test="product-name"]');
+    this.productNames = page.locator('[data-test="product-name"]:visible');
   }
 
   async goto() {
